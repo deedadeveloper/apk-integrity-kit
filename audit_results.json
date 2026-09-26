@@ -1,0 +1,1119 @@
+{
+    "timestamp": "2026-09-26T06:54:14.502181",
+    "scan_type": "full_device",
+    "items": [
+        {
+            "package": "com.sec.imslogger",
+            "path": "/system/priv-app/ImsLogger/ImsLogger.apk",
+            "status": "success",
+            "sha256": "c4f1b0a9c8d764def08a36ec0c311a5b6cf0f667000de76a949ce6e47d579935",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.ConnectivityUxOverlay",
+            "path": "/product/app/ConnectivityUxOverlay/ConnectivityUxOverlay.apk",
+            "status": "success",
+            "sha256": "dad37371c1373bff3c5f08ed9a0ee4424475845c7242de7b98f9ca7e1fc98352",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.settingshelper",
+            "path": "/system/priv-app/SHClient/SHClient.apk",
+            "status": "success",
+            "sha256": "11afe3dc685b55d87463c03e6ccb33a947f80c2c49dda2d81b58d0079da42e1b",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.app.soundpicker",
+            "path": "/system/app/SoundPicker_B/SoundPicker_B.apk",
+            "status": "success",
+            "sha256": "33094b5e919b7e0fe0a91312d2e49c66639ffca331d05b19e60b168f7c28d805",
+            "error": null
+        },
+        {
+            "package": "com.android.bookmarkprovider",
+            "path": "/system/app/BookmarkProvider/BookmarkProvider.apk",
+            "status": "success",
+            "sha256": "1530d9b9d8467cc1a536b8fd384e8fd8f65e7382485ed7d0d380c038cf96a116",
+            "error": null
+        },
+        {
+            "package": "com.google.android.documentsui",
+            "path": "/data/app/~~d_M4bAR0WqmARW0M4Y7szg==/com.google.android.documentsui-lwmd-6J55ZlAl1x4qVkdMA==/base.apk",
+            "status": "success",
+            "sha256": "b470819b6b7e6659d2903e6eac96ca463533781300b83a3580101d9044be4f82",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.setting.multisound",
+            "path": "/system/priv-app/MultiSoundSetting/MultiSoundSetting.apk",
+            "status": "success",
+            "sha256": "f109a27cdbe63d9c18a8d585e4cfb8f00edec02eab09c7253e94e494455ae691",
+            "error": null
+        },
+        {
+            "package": "com.samsung.internal.systemui.navbar.sec_gestural_no_hint",
+            "path": "/product/overlay/NavigationBarModeSamsungGesturalNoHint/NavigationBarModeSamsungGesturalNoHintOverlay.apk",
+            "status": "success",
+            "sha256": "150d16d3ca5a9af59cc887c1606bb9877d363efa743d1ae981c2f92379a8c0a4",
+            "error": null
+        },
+        {
+            "package": "com.google.android.connectivity.resources",
+            "path": "/apex/com.android.tethering/priv-app/ServiceConnectivityResourcesGoogle@371021120/ServiceConnectivityResourcesGoogle.apk",
+            "status": "success",
+            "sha256": "7966caea39190ab10748df837b92d6ee83ac0da49b17267d7289ea46f7d72ce3",
+            "error": null
+        },
+        {
+            "package": "com.google.android.verifier.overlay",
+            "path": "/product/overlay/GmsConfigOverlayADVerifier.apk",
+            "status": "success",
+            "sha256": "d65a80b2712bec3befc187432cad6ba6c893813437cb49feeb34a83ffd68445d",
+            "error": null
+        },
+        {
+            "package": "android.auto_generated_rro_vendor__",
+            "path": "/vendor/overlay/framework-res__auto_generated_rro_vendor.apk",
+            "status": "success",
+            "sha256": "c0c936646faad36c74339fa5bda51b633f9124a53b4e3193850f3d850ae20b2c",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.smartface",
+            "path": "/system/priv-app/smartfaceservice/smartfaceservice.apk",
+            "status": "success",
+            "sha256": "6afac8875a62eb78a8e58cd0c8897a74f3c7f4670362e13e1f7f4c24ae07a7df",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.mimage.avatarstickers",
+            "path": "/system/priv-app/AvatarEmojiSticker/AvatarEmojiSticker.apk",
+            "status": "success",
+            "sha256": "f649bcc966e68716d2625532d4a10a11af9ce973a8fab0339b8e0d8a31a825a3",
+            "error": null
+        },
+        {
+            "package": "com.sec.location.nfwlocationprivacy",
+            "path": "/system/app/NfwLocationPrivacy/NfwLocationPrivacy.apk",
+            "status": "success",
+            "sha256": "b6c850f10e6cbf531def5a7d857aec0adba0ce3f0b85014c152fb14275d5a1a1",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.CcInfo",
+            "path": "/system/app/ccinfo/ccinfo.apk",
+            "status": "success",
+            "sha256": "8e03d888e79b9de937acd9d4d0927d5dff7079e5e4073fe8fec2855ebab1d3e6",
+            "error": null
+        },
+        {
+            "package": "com.google.android.sdksandbox",
+            "path": "/apex/com.android.adservices/app/SdkSandboxGoogle@372038020/SdkSandboxGoogle.apk",
+            "status": "success",
+            "sha256": "e0a192ee89202edc717df96d67717757955def3aec7c872009c35946f1714036",
+            "error": null
+        },
+        {
+            "package": "com.itsaky.androidide",
+            "path": "/data/app/~~5jve1xD_gRGOlvnSqnWljw==/com.itsaky.androidide-JX6LcIO97S6Q6HF9heflbQ==/base.apk",
+            "status": "success",
+            "sha256": "949f8dd5c432dfe9c99fe286c389e602828427b9e3a6ead4a05fe25ec8bb11e0",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.messageguardsync",
+            "path": "/system/app/MessageGuardSync/MessageGuardSync.apk",
+            "status": "success",
+            "sha256": "f043ef28866b81f666c7c5fd18fad569ef295832213ceacb28d83edf449440d0",
+            "error": null
+        },
+        {
+            "package": "com.microsoft.office.outlook",
+            "path": "/data/app/~~eo86VE4Xobsfi6A4fzmEcA==/com.microsoft.office.outlook-1fvXo3rybLB2JVFHxZCNYQ==/base.apk",
+            "status": "success",
+            "sha256": "1455eb6f34ae36d2c5cb59d0d8145c382f028d704da1e107f1a91ad65a929f92",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.spayfw",
+            "path": "/data/app/~~pL4ewhxIBJNFUps3RAdMjQ==/com.samsung.android.spayfw-adbbl4gvYv3N2PZiJOu3Rw==/base.apk",
+            "status": "success",
+            "sha256": "a25fd43979e4f646f43c09ecdeef58a98cd0aab0df241ae8407c87cf4201f0dd",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.app.telephonyui.esimclient",
+            "path": "/system/priv-app/EsimClient/EsimClient.apk",
+            "status": "success",
+            "sha256": "abc75947bac8c7f8062437641571d345764e0a946b7359d96a8fb2f639ec059f",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.app.safetyassurance",
+            "path": "/system/priv-app/SendHelpMessage/SendHelpMessage.apk",
+            "status": "success",
+            "sha256": "9c64aa4deb0eb4d956d6d4d411815c58e00ee3d14c1598608e7f9e579c020790",
+            "error": null
+        },
+        {
+            "package": "com.android.bips",
+            "path": "/system/priv-app/BuiltInPrintService/BuiltInPrintService.apk",
+            "status": "success",
+            "sha256": "b27b4faa5f8090dc1be36fe83ed44f6efcd01006fb0c4db8b3caa61969ab0205",
+            "error": null
+        },
+        {
+            "package": "com.android.providers.settings.auto_generated_rro_product__",
+            "path": "/product/overlay/SettingsProvider__a16xtfn__auto_generated_rro_product.apk",
+            "status": "success",
+            "sha256": "bafa58404e8de941e680fc354671609fc6fccbcf27abcbf83313ea844491f917",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.app.myfiles",
+            "path": "/data/app/~~Xj86NAVcV4RxZ3zAXggapA==/com.sec.android.app.myfiles-ZBXMDhSwwI3g3r4XsV8-vA==/base.apk",
+            "status": "success",
+            "sha256": "c94287e831a1be50568232174779a95909f4f49a811b67f0908a718c78560bcd",
+            "error": null
+        },
+        {
+            "package": "com.knox.vpn.proxyhandler",
+            "path": "/system/priv-app/knoxvpnproxyhandler/knoxvpnproxyhandler.apk",
+            "status": "success",
+            "sha256": "5c9848e141dc80e8c18aed5e89eadc8328538d69be3457d39da1b542f1049d14",
+            "error": null
+        },
+        {
+            "package": "com.clone.android.dual.space",
+            "path": "/data/app/~~LozCmJPNySxQRjB2Ui4DxQ==/com.clone.android.dual.space-Y9Q9JWgQE5zOmX_9wXzeZg==/base.apk",
+            "status": "success",
+            "sha256": "adb8084a4142a5a7db1593531a941f26890f14fa112202728b4d9c58d6af6d2c",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.dqagent",
+            "path": "/system/priv-app/DeviceQualityAgent37/DeviceQualityAgent37.apk",
+            "status": "success",
+            "sha256": "269a6025a252087fac2d76563bcc7704f9bf6cc1ef54791ed0c03b576f7165ca",
+            "error": null
+        },
+        {
+            "package": "helium314.keyboard",
+            "path": "/data/app/~~LEhumJo0j7x6id9SUWPJFQ==/helium314.keyboard-cYK-C7WPuXJQVPv1hSDi4Q==/base.apk",
+            "status": "success",
+            "sha256": "eb9c06685ebd5b7307491da9ef15fb5e29694077a934a8699b9b6772c6f76075",
+            "error": null
+        },
+        {
+            "package": "com.sec.vsim.ericssonnsds.webapp",
+            "path": "/system/priv-app/NSDSWebApp/NSDSWebApp.apk",
+            "status": "success",
+            "sha256": "2e7052bcc1985a10f1766485d1076ee23def84bc317e2b53d89e926605805e0b",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.dbsc",
+            "path": "/system/priv-app/DeviceBasedServiceConsent/DeviceBasedServiceConsent.apk",
+            "status": "success",
+            "sha256": "6ee35a6dc743371b24194296ade24fb852386770edffb8d42ffb7f6c32c9d677",
+            "error": null
+        },
+        {
+            "package": "com.wssyncmldm",
+            "path": "/system/priv-app/FotaAgent/FotaAgent.apk",
+            "status": "success",
+            "sha256": "25c2160af3151fe3e4320fb802ab570110eb486f350a310e5a8d10ceaa9d91cf",
+            "error": null
+        },
+        {
+            "package": "com.vzw.apnlib",
+            "path": "/system/app/VZWAPNLib_STG/VZWAPNLib_STG.apk",
+            "status": "success",
+            "sha256": "cc4f04985486d2727ed1cfa2309b6e630b78afa360bb641257c09313d2183a97",
+            "error": null
+        },
+        {
+            "package": "com.foxdebug.acode",
+            "path": "/data/app/~~W1wzY4zBe9SV9nD2YZNVpQ==/com.foxdebug.acode-di_vwxUPg-H-GfARWzXx7A==/base.apk",
+            "status": "success",
+            "sha256": "6e8006a0b0bc0a8c2d8c09bf3bb018cb86632f8d9738ff34c6b83d686301e742",
+            "error": null
+        },
+        {
+            "package": "moe.shizuku.privileged.api",
+            "path": "/data/app/~~MtZXDT2BNv84M0zw2V4-7w==/moe.shizuku.privileged.api--1hBSYg5LHWrMUx1np8uXw==/base.apk",
+            "status": "success",
+            "sha256": "6e273ab0e991c4e79bc8b1bbb9b9dd739ccac1a8712a541a214078886b7b790f",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.themecenter",
+            "path": "/system/priv-app/ThemeCenter/ThemeCenter.apk",
+            "status": "success",
+            "sha256": "8519982724a66759d4a0776cd9ca31808ae8bf264e305231dfb15a48bc5addb9",
+            "error": null
+        },
+        {
+            "package": "com.android.phone.auto_generated_characteristics_rro",
+            "path": "/product/overlay/TeleService__phone__auto_generated_characteristics_rro.apk",
+            "status": "success",
+            "sha256": "6429fd3c047d42cab73de4102f9abdbd20b1b2fba06fbad14cbe9b102fcb4768",
+            "error": null
+        },
+        {
+            "package": "dev.imranr.obtainium.fdroid",
+            "path": "/data/app/~~6s89atzG-zJJtoESaTz1TA==/dev.imranr.obtainium.fdroid-EomYegQg2yJLfumvV4M4Kw==/base.apk",
+            "status": "success",
+            "sha256": "8d03b4f02f070d8e64f448ce77ad66daccce9a585e4015b984ee5a7ddee9c29c",
+            "error": null
+        },
+        {
+            "package": "com.foss.aihub",
+            "path": "/data/app/~~XQudHpPpxr-PKbyJ6LAy5A==/com.foss.aihub-5N3lfhMUoXjZYQGdvdpxXQ==/base.apk",
+            "status": "success",
+            "sha256": "f270b5dc2e2f82199ae50bec58e90ba8153b1588981bc336a3a406b85e9c55c3",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.emergencylauncher",
+            "path": "/system/app/EmergencyLauncher/EmergencyLauncher.apk",
+            "status": "success",
+            "sha256": "9ad0992673b3de9cacdb961ba4e4f8b35409a60b17ef6b27b4af4bc2237ec602",
+            "error": null
+        },
+        {
+            "package": "com.android.wallpapercropper",
+            "path": "/system/system_ext/priv-app/WallpaperCropper/WallpaperCropper.apk",
+            "status": "success",
+            "sha256": "47db1748e5b8e9a563c0b6b147e7edcdd762c0bcf2668807023c9fce27506d36",
+            "error": null
+        },
+        {
+            "package": "com.android.printspooler",
+            "path": "/system/app/PrintSpooler/PrintSpooler.apk",
+            "status": "success",
+            "sha256": "d39e90dc026ed9452d9631abed466d0929bf34a83cec597980ec1a0ff9f07f0a",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.knox.knnr",
+            "path": "/system/priv-app/KnoxNeuralNetworkRuntime/KnoxNeuralNetworkRuntime.apk",
+            "status": "success",
+            "sha256": "dbae1485965bacb2acb496755246b30b5a86812480b0cf8b6374b48746557b92",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.accessibility.talkback",
+            "path": "/system/priv-app/TalkbackSE/TalkbackSE.apk",
+            "status": "success",
+            "sha256": "d8bbe3a1713e475cc4a9b0026357961b5bec9bd8fb24cf039fd41d0db27007f0",
+            "error": null
+        },
+        {
+            "package": "com.skms.android.agent",
+            "path": "/system/priv-app/SKMSAgent/SKMSAgent.apk",
+            "status": "success",
+            "sha256": "35beab88083cbbf51c256505653240bf5e5d69bf3c5cca8c5d061776d775fdf2",
+            "error": null
+        },
+        {
+            "package": "com.google.android.modulemetadata",
+            "path": "/data/app/~~I31h-SSHgz07rI5xEbBnfA==/com.google.android.modulemetadata-TVd_sRT9P1C2YQEUrtQiiA==/base.apk",
+            "status": "success",
+            "sha256": "e1455fbe765906eb73f909b28788e903026653fdf6f492e3d72674210784bbf9",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.soagent",
+            "path": "/system/priv-app/SOAgent77/SOAgent77.apk",
+            "status": "success",
+            "sha256": "b37f6461e10d5f69372d1ae848ba7e35ea0d15db2e99aebe51f6fda5fc953c80",
+            "error": null
+        },
+        {
+            "package": "com.android.uwb.resources",
+            "path": "/apex/com.android.uwb/priv-app/ServiceUwbResources@BP4A.251205.006/ServiceUwbResources.apk",
+            "status": "success",
+            "sha256": "b7ede120840e2b0c6130954c5bf03a8d3aaeddd0515aa84d893cef98e4997c59",
+            "error": null
+        },
+        {
+            "package": "com.google.android.cellbroadcastreceiver",
+            "path": "/apex/com.android.cellbroadcast/priv-app/GoogleCellBroadcastApp@371017160/GoogleCellBroadcastApp.apk",
+            "status": "success",
+            "sha256": "d9c8662bc0a0116a0a80ed8fb9e222951cc566f6377720b0b5c9d9d7e65a6f93",
+            "error": null
+        },
+        {
+            "package": "me.proton.android.drive",
+            "path": "/data/app/~~Xm3CbSZCasInB7VLl5QNUw==/me.proton.android.drive-JL18q4M9EaICdt5Io5aF5g==/base.apk",
+            "status": "success",
+            "sha256": "c6f942a85e037836e747ee99f1dc06594d26d8e186d45e449f20d0ca0dd1c4e3",
+            "error": null
+        },
+        {
+            "package": "com.android.virtualdevicemanager.auto_generated_characteristics_rro",
+            "path": "/product/overlay/VirtualDeviceManager__phone__auto_generated_characteristics_rro.apk",
+            "status": "success",
+            "sha256": "48fcb3a0f89952040294d8812b46e7716e8afd0be134cddac6116d17811668b1",
+            "error": null
+        },
+        {
+            "package": "com.android.cts.priv.ctsshim",
+            "path": "/apex/com.android.apex.cts.shim/priv-app/CtsShimPriv@MAIN/CtsShimPriv.apk",
+            "status": "success",
+            "sha256": "9f57f27d9928bc989dd15edbc455e498d5137a982abc9e6aa16760450a045e96",
+            "error": null
+        },
+        {
+            "package": "com.android.dreams.phototable",
+            "path": "/system/app/PhotoTable/PhotoTable.apk",
+            "status": "success",
+            "sha256": "eec4e1de9d6a4947272a511ef14ed582bc60302c975bbcda040c71b8bfb4ea0c",
+            "error": null
+        },
+        {
+            "package": "com.google.android.photopicker",
+            "path": "/apex/com.android.mediaprovider/priv-app/PhotopickerGoogle@371513040/PhotopickerGoogle.apk",
+            "status": "success",
+            "sha256": "f06df90c5ef08a09f1ba997e81d24f2ede9ee24963b1531475f302a5ca863be2",
+            "error": null
+        },
+        {
+            "package": "com.samsung.slsi.telephony.silentlogging",
+            "path": "/system/system_ext/app/ModemLogging/ModemLogging.apk",
+            "status": "success",
+            "sha256": "abd374dae053c68e42c0742ef462fd48e6c98d9be40c6125a47427fef5da18cc",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.networkdiagnostic",
+            "path": "/system/priv-app/NetworkDiagnostic/NetworkDiagnostic.apk",
+            "status": "success",
+            "sha256": "7d746914fb9e73cac1e0dc58515d75dd275894433599be3902ccbd6d994d2c0f",
+            "error": null
+        },
+        {
+            "package": "com.sec.facatfunction",
+            "path": "/system/priv-app/FacAtFunction/FacAtFunction.apk",
+            "status": "success",
+            "sha256": "0a697cbb454c2efe9ff14b3f92abd2b1c9c4c4271d65da7a002f833a4c54cc30",
+            "error": null
+        },
+        {
+            "package": "proton.android.pass",
+            "path": "/data/app/~~uHIr1y4CjEsZ-3hmwvjcHw==/proton.android.pass-qVHDxCYxziqKv-kFOFB0GQ==/base.apk",
+            "status": "success",
+            "sha256": "0d8b8334e20ddf1ab2a361f3c3a41ff85dea690fc6d1582c664d3ee83493e774",
+            "error": null
+        },
+        {
+            "package": "org.cryptomator",
+            "path": "/data/app/~~lJiXvzHmhJmOdQIjH2CVHA==/org.cryptomator-87nwoiPUI8Vgmx_29LmHsg==/base.apk",
+            "status": "success",
+            "sha256": "fc660a486941c65756da07acfd73293345814acea772595d3ee74856399e561a",
+            "error": null
+        },
+        {
+            "package": "com.facebook.orca",
+            "path": "/data/app/~~Cf8YC66W1VIbVj5QkKeBSQ==/com.facebook.orca-nzvOVjJfDFcwwUUmcWJVIA==/base.apk",
+            "status": "success",
+            "sha256": "b5611b785048cc85cd15ca2a5f6b8ff3cd0eb8fd700707b59773d951b0fe2a82",
+            "error": null
+        },
+        {
+            "package": "com.android.wifi.dialog",
+            "path": "/apex/com.android.wifi/app/WifiDialog@BP4A.251205.006/WifiDialog.apk",
+            "status": "success",
+            "sha256": "160efb634d03c7a6adf37f5206306597e64082449624df6f6e762f64c0e17fe4",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.wifi.saeupgradeoffload.resources",
+            "path": "/system/app/WifiRROverlayAppSaeUpgradeOffload/WifiRROverlayAppSaeUpgradeOffload.apk",
+            "status": "success",
+            "sha256": "d6efe949af9f4fd05c8c4e276c4480243a6f2d046ce1655efb4dd8e6858093b3",
+            "error": null
+        },
+        {
+            "package": "com.verizon.mips.services",
+            "path": "/data/app/~~5fO5nvDfhlDwKhhHJLY6_w==/com.verizon.mips.services-Sctvs17EvTpwbwyX21Cksw==/base.apk",
+            "status": "success",
+            "sha256": "718f13211c8c8df2cad5b93f29853c0b12ba677455b99ab66b22b991de9144e0",
+            "error": null
+        },
+        {
+            "package": "com.samsung.sait.sohservice",
+            "path": "/system/priv-app/SohService/SohService.apk",
+            "status": "success",
+            "sha256": "432a69a82ed298dc92065bc01686e659832d1530ea1e2525d4097228ef805c96",
+            "error": null
+        },
+        {
+            "package": "proton.android.meet",
+            "path": "/data/app/~~ZMDsS-G1gpxXIKP60_fn9A==/proton.android.meet-VuO_BONwi2nX3lpMSzuPSA==/base.apk",
+            "status": "success",
+            "sha256": "3720299acb5f09d30079846e420986a4da76a6f8631e4ba7c61c5ad343b45b48",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.nfc.resources.usa",
+            "path": "/system/app/NfcRROverlayUsa/NfcRROverlayUsa.apk",
+            "status": "success",
+            "sha256": "1461b1a157d24cca40e2245867c7655bb154c29903bea0e3ba4f6f2277bfda17",
+            "error": null
+        },
+        {
+            "package": "com.android.htmlviewer",
+            "path": "/system/app/SecHTMLViewer/SecHTMLViewer.apk",
+            "status": "success",
+            "sha256": "49a2e7af1a8c73bc2da233c13a461ad0ea36d0c15a85624e598ad8826375326d",
+            "error": null
+        },
+        {
+            "package": "com.termux",
+            "path": "/data/app/~~nT4Adx6DVdfXDFNVMfYhDw==/com.termux-Q9bTRMHu8USpxkHCGYVdmg==/base.apk",
+            "status": "success",
+            "sha256": "e6265a57eb5ca363808488e3b01955958bed93bc0c8a0d281849b363b11027ec",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.diagmonagent",
+            "path": "/system/priv-app/DiagMonAgent97/DiagMonAgent97.apk",
+            "status": "success",
+            "sha256": "304338e645b7c7bbe1d3199cea956a23843545efff2fd0f294c7470fa7190233",
+            "error": null
+        },
+        {
+            "package": "com.emanuelef.remote_capture",
+            "path": "/data/app/~~acUFD686ShUTrit6Id_8wA==/com.emanuelef.remote_capture-Fhb5wu3qZyUGJfXijUPunA==/base.apk",
+            "status": "success",
+            "sha256": "e03f79082278b3754b4954c7537e7c9f7681e5995a44e70aa1589eca10190066",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.container",
+            "path": "/system/app/ContainerService/ContainerService.apk",
+            "status": "success",
+            "sha256": "436dc9383011f0aca61fdf52ffafc98b17a1466f1f965ceb878a05ced4e21715",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.knox.kfbp",
+            "path": "/system/priv-app/KnoxFrameBufferProvider/KnoxFrameBufferProvider.apk",
+            "status": "success",
+            "sha256": "e2973bf7fd325d95546cb2040f8bf0c881c3f3189ad18efa7ae158ed359bf4ab",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.app.setupwizardlegalprovider",
+            "path": "/system/app/SetupWizardLegalProvider/SetupWizardLegalProvider.apk",
+            "status": "success",
+            "sha256": "3b7c724e66d1a7aab50b4b56d5039df1a69d5b7d229d6c8ca872428fefeb9490",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.app.qsfastpairoverlay",
+            "path": "/product/overlay/GmsQSfastpairOverlay.apk",
+            "status": "success",
+            "sha256": "a4f3644593c34da97da1c8ea947f54c8b2dd6336e5e921ddba727a69b3d20eed",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.mimage.photoretouching",
+            "path": "/system/priv-app/PhotoEditor_Mid/PhotoEditor_Mid.apk",
+            "status": "success",
+            "sha256": "ff4efa5e3d81f1bb28cceb3ded15ef5660e39f3ef1854a230f6498df80c69458",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.wallpaper.live",
+            "path": "/system/priv-app/SpriteWallpaper/SpriteWallpaper.apk",
+            "status": "success",
+            "sha256": "9092ba0b8dbe6c851427bd9654bb99bc5a7ddddcd161e4a990c896d100d9363d",
+            "error": null
+        },
+        {
+            "package": "com.android.carrierconfig",
+            "path": "/system/privnfig/CarrierConfig.apk",
+            "status": "inaccessible",
+            "sha256": null,
+            "error": "File not accessible or restricted"
+        },
+        {
+            "package": "com.samsung.cmh",
+            "path": "/system/priv-app/CMHProvider/CMHProvider.apk",
+            "status": "success",
+            "sha256": "24941b197f6d5ff8d522701217d4bdea70daaa6aeeb103b6238c6e2ea77213a8",
+            "error": null
+        },
+        {
+            "package": "com.android.location.fused",
+            "path": "/system/priv-app/FusedLocation/FusedLocation.apk",
+            "status": "success",
+            "sha256": "a1e9a2888e0b17108fa9308471177897e764241b7a0899d973c8197ad4fb5c53",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.sdm.config",
+            "path": "/system/priv-app/SDMConfig/SDMConfig.apk",
+            "status": "success",
+            "sha256": "b88b546396f6391f8847174c991385bc2a124c6fd5c5efe2b3a982a79fa180be",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.location",
+            "path": "/system/app/SLocation/SLocation.apk",
+            "status": "success",
+            "sha256": "bc000a43b516c9baef24ecda3cd06c5a68fe88e6b3b09282113143327e875656",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.widgetapp.easymodecontactswidget",
+            "path": "/system/app/EasymodeContactsWidget81/EasymodeContactsWidget81.apk",
+            "status": "success",
+            "sha256": "9ce4d03da410acab519f4d195e29be3306004486229c910e9633a6ff31f56b93",
+            "error": null
+        },
+        {
+            "package": "com.google.ar.core",
+            "path": "/data/app/~~DipF_kKUAuI-4lnUdRy0zw==/com.google.ar.core-QVX4CJoXF5l_kApaqVV3gA==/base.apk",
+            "status": "success",
+            "sha256": "905d63c2e97cef8df19c1621b517dea9b8775183916f16cb65ab64ba9fe5e3ff",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.wifi.resources",
+            "path": "/system/app/WifiRROverlayApp/WifiRROverlayApp.apk",
+            "status": "success",
+            "sha256": "522cc8a6271a88f5c1afbcc052d223aeea0f4c6e1baf4ebf621352cfcfb64e5e",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.incallui",
+            "path": "/system/priv-app/SamsungInCallUI/SamsungInCallUI.apk",
+            "status": "success",
+            "sha256": "0b99c0019397c3e62a983f0d047a0896a177a21faef2e7d0ce1f5a792a486c9c",
+            "error": null
+        },
+        {
+            "package": "com.dti.tracfone",
+            "path": "/system/priv-app/Ignite_TFN/Ignite_TFN.apk",
+            "status": "success",
+            "sha256": "87d29022571feae100dd21be1251829123988ac12f5f60a4de3ee5ec315a978c",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.privacydashboard",
+            "path": "/system/priv-app/PrivacyDashboard/PrivacyDashboard.apk",
+            "status": "success",
+            "sha256": "7fd481487ee68521a54573334c0dfd0f3079a0e6f4b31ec6ccaf71d846faec95",
+            "error": null
+        },
+        {
+            "package": "com.samsung.ts43authservice",
+            "path": "/system/priv-app/Ts43AuthService/Ts43AuthService.apk",
+            "status": "success",
+            "sha256": "57d3ac386b2f0b014d0c5f5fcbd4f01658823ea120f3a7ab676ffd22862aca95",
+            "error": null
+        },
+        {
+            "package": "com.sec.sve",
+            "path": "/system/app/sveservice/sveservice.apk",
+            "status": "success",
+            "sha256": "3093c0716c80e98c3d481502e0a7653e9e4ccfb45eb1902adf7e1b3a1cffa9ee",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.service.stplatform",
+            "path": "/system/priv-app/SmartThingsKit/SmartThingsKit.apk",
+            "status": "success",
+            "sha256": "910f5636b984f19b2b5cfae0d64d3daf2d41c13791b7eef7153c6838496c47e3",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.networkstack",
+            "path": "/product/app/NetworkStackOverlay/NetworkStackOverlay.apk",
+            "status": "success",
+            "sha256": "42266715ab6789941b4f19da839b837a64d9823b70418cc5e09df03d3792f0d1",
+            "error": null
+        },
+        {
+            "package": "com.android.internal.systemui.navbar.gestural",
+            "path": "/product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk",
+            "status": "success",
+            "sha256": "70a48169dbfeedc4220284cf4c704a3b4556d2cfd4f395ffbad4b43892ec2e50",
+            "error": null
+        },
+        {
+            "package": "com.facebook.katana",
+            "path": "/data/app/~~JgnQk31TRVqVSW-SLgxPPg==/com.facebook.katana-ca-Jf2-hUaHuJVV81yV4fA==/base.apk",
+            "status": "success",
+            "sha256": "e1af64f8200678ad5155a77b69e98d724faf80b2b1597a1f02a877e167908187",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.app.hwmoduletest",
+            "path": "/system/app/HMT/HMT.apk",
+            "status": "success",
+            "sha256": "bc49ad0e43435c214bf095f1e36a407a74cafa00d96afe3610cffed72ee56ff5",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.easyMover",
+            "path": "/system/app/SmartSwitchStub/SmartSwitchStub.apk",
+            "status": "success",
+            "sha256": "b1b8116554a31d0252278d0afdfea4f2ff9785fe845f7179e2477ca6b19e4f7e",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.lool",
+            "path": "/data/app/~~pITGUj1SM_vr58Mpgab4iQ==/com.samsung.android.lool-zbPfMyWFVhxmYElv5PLStA==/base.apk",
+            "status": "success",
+            "sha256": "457763ec4f26c26f7a9069f0f5f2441cdc6783f199b4a65d7aeb18908243f169",
+            "error": null
+        },
+        {
+            "package": "com.google.android.overlay.gmsconfig.common",
+            "path": "/product/overlay/GmsConfigOverlayCommon.apk",
+            "status": "success",
+            "sha256": "232dbeb9fe97f5da71399f3553d60e3b68b28892613feafe83c00108bcc1b714",
+            "error": null
+        },
+        {
+            "package": "com.microsoft.skydrive",
+            "path": "/system/priv-app/OneDrive_Samsung_v3/OneDrive_Samsung_v3.apk",
+            "status": "success",
+            "sha256": "0cddc2cb54d460d70a1d2aaabab7bb588fdf3708404347334a7cd653bda241ea",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.providers.factory",
+            "path": "/system/priv-app/FactoryTestProvider/FactoryTestProvider.apk",
+            "status": "success",
+            "sha256": "17c608de0f6f06696faceba18b2e89b715b12f3ea1ee7d2aac1f358a62504c80",
+            "error": null
+        },
+        {
+            "package": "com.samsung.sec.android.teegris.tui_service",
+            "path": "/system/app/TEEgrisTuiService/TEEgrisTuiService.apk",
+            "status": "success",
+            "sha256": "1409fd5fe731fa5d7790699781ab092b5fb3d9f9f963b78f8ab23a938d40cb05",
+            "error": null
+        },
+        {
+            "package": "com.android.internal.display.cutout.emulation.tall",
+            "path": "/product/overlay/DisplayCutoutEmulationTall/DisplayCutoutEmulationTallOverlay.apk",
+            "status": "success",
+            "sha256": "f65dbb651dc3d6487876cfb30bf713056fef8bfdafab2aeca72c50e6d8021ffa",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.inputshare",
+            "path": "/system/priv-app/MultiControl/MultiControl.apk",
+            "status": "success",
+            "sha256": "36472df714c13313ebed1954cb69d526583922b47ef443c6ce9da7c4777f18fb",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.kgclient",
+            "path": "/system/priv-app/KnoxGuard/KnoxGuard.apk",
+            "status": "success",
+            "sha256": "09fd4feb062aa4df0a29e59e14f66ea08ef42ef1279e4bd84c0595ffcbe31d6f",
+            "error": null
+        },
+        {
+            "package": "com.google.android.as",
+            "path": "/data/app/~~sH8PVx892eFzf3Vz5AfBxQ==/com.google.android.as-Wm3EM9ckjsmpRHAX_A4owQ==/base.apk",
+            "status": "success",
+            "sha256": "4e209056fcd9ca39484b7a13125c526827ba298126bdfcfdfe948e9526537813",
+            "error": null
+        },
+        {
+            "package": "com.samsung.vvm",
+            "path": "/system/priv-app/UnifiedVVM/UnifiedVVM.apk",
+            "status": "success",
+            "sha256": "add9d10c718db489b04348a2c0e4eab507d38c21ec91758ff997aae901b75185",
+            "error": null
+        },
+        {
+            "package": "com.google.android.signature",
+            "path": "/apex/com.android.mediaprovider/priv-app/SignatureGoogle@371513040/SignatureGoogle.apk",
+            "status": "success",
+            "sha256": "98cdfc1c2d9f3445271399f60fe0bf6bd48a461438c842e4fd41d84c96932cd5",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.dsms",
+            "path": "/system/app/DsmsAPK/DsmsAPK.apk",
+            "status": "success",
+            "sha256": "3b4052b68427c3099400c62c5190fea37455d897b9a63a614338db54bff386c9",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.da.daagent",
+            "path": "/system/app/DAAgent/DAAgent.apk",
+            "status": "success",
+            "sha256": "3d5e247a897aaf7b1825fbbc67fa122d68e802ac5d4b923fbfaad69106202159",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.app.soundalive",
+            "path": "/system/priv-app/SoundAlive_B2/SoundAlive_B2.apk",
+            "status": "success",
+            "sha256": "2d9537eac59de0a48ece0710fb0db9904b9db1a0be1c56419d60eea4649d5800",
+            "error": null
+        },
+        {
+            "package": "com.android.traceur",
+            "path": "/system/app/Traceur/Traceur.apk",
+            "status": "success",
+            "sha256": "7c1567faa3d53ff39ed2c9b4075cbc3efd4b1e77343b6edf53fa9fe6ef49efa0",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.honeyboard",
+            "path": "/system/app/HoneyBoard/HoneyBoard.apk",
+            "status": "success",
+            "sha256": "164b78d260bd8df82505e68ed5737d146556a39058d8e2026c7073eb66c4664e",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.app.clipboardedge",
+            "path": "/system/app/ClipboardEdge/ClipboardEdge.apk",
+            "status": "success",
+            "sha256": "033efd1626c0a001a442496ed263d1463b0f80a8a02cb0ae5b3b1a38d3970373",
+            "error": null
+        },
+        {
+            "package": "com.google.android.overlay.gmsconfig.photos",
+            "path": "/product/overlay/GmsConfigOverlayPhotos.apk",
+            "status": "success",
+            "sha256": "03d6624a562c82380f2fede4ecbb731a057988cd5f7506fd02f53424b365eb1e",
+            "error": null
+        },
+        {
+            "package": "com.android.avatarpicker",
+            "path": "/system/system_ext/priv-app/AvatarPicker/AvatarPicker.apk",
+            "status": "success",
+            "sha256": "1903e505ace5710b54fc1c6de5b960966dead98d25c6efa564dabb911b3620df",
+            "error": null
+        },
+        {
+            "package": "com.android.providers.downloads.ui",
+            "path": "/system/priv-app/DownloadProviderUi/DownloadProviderUi.apk",
+            "status": "success",
+            "sha256": "38bbf0be68b3272ea2875dfc64f3643ec6518f0a726dfe4bf3abfcf44e5c25bb",
+            "error": null
+        },
+        {
+            "package": "me.zhanghai.android.files",
+            "path": "/data/app/~~a5dKEI1yKfxJYBcPLDHeuw==/me.zhanghai.android.files-C_FpoTMYZ2t8Rt9XhtUWrQ==/base.apk",
+            "status": "success",
+            "sha256": "2fe900bf43d725b655008d438f5ca46d0da0f301e3784403b5b96c3fc2df6e8a",
+            "error": null
+        },
+        {
+            "package": "com.sec.providers.assisteddialing",
+            "path": "/system/app/AssistedDialingProvider/AssistedDialingProvider.apk",
+            "status": "success",
+            "sha256": "df6758c1c8342d8faef56dcc84b5b731aae21c2d5d3f9a978458f044eb7e74cb",
+            "error": null
+        },
+        {
+            "package": "com.android.settings",
+            "path": "/system/priv-app/SecSettings/SecSettings.apk",
+            "status": "success",
+            "sha256": "1493624773578b56463608d56b6e64cbe27aa99a6096181f7586e48a14192051",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.app.setupwizard",
+            "path": "/system/priv-app/SetupWizard_USA/SetupWizard_USA.apk",
+            "status": "success",
+            "sha256": "ed0636018c9db645193682c5502487ea99c91a7d6ce0a74aada941d073d3d9ed",
+            "error": null
+        },
+        {
+            "package": "com.android.virtualmachine.res",
+            "path": "/apex/com.android.virt/app/android.system.virtualmachine.res@BP4A.251205.006/android.system.virtualmachine.res.apk",
+            "status": "success",
+            "sha256": "4de77c4cc382b520f5459b50661a72f670f734bf27d7b66f85d09eb4b752abbe",
+            "error": null
+        },
+        {
+            "package": "com.google.android.ondevicepersonalization.services",
+            "path": "/apex/com.android.ondevicepersonalization/priv-app/OnDevicePersonalizationGoogle@372038020/OnDevicePersonalizationGoogle.apk",
+            "status": "success",
+            "sha256": "0364f3907ee35eca2536d07dcfa3df54dc73afacf9354fa900b89b5d262cc164",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.appseparation",
+            "path": "/system/priv-app/SecAppSeparation/SecAppSeparation.apk",
+            "status": "success",
+            "sha256": "60183e355901eeb96969d49230ea579085572eae46edeb427a7cc5cf5a01cd12",
+            "error": null
+        },
+        {
+            "package": "com.android.credentialmanager",
+            "path": "/system/priv-app/CredentialManager/CredentialManager.apk",
+            "status": "success",
+            "sha256": "9714cc9d3c304ef9700d27fcfd350684aa6aa51868fcfc79f56fc0d70885a330",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.app.telephonyui",
+            "path": "/system/priv-app/TelephonyUI/TelephonyUI.apk",
+            "status": "success",
+            "sha256": "06a44b53996fca16d4635786050b6e19f382b231e99dfe678ecfe49e573c6878",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.wifi.softapwpathree.resources",
+            "path": "/vendor/overlay/SoftapOverlayWpa3/SoftapOverlayWpa3.apk",
+            "status": "success",
+            "sha256": "21f1a26bd4dea643bed9a3824fbe466ad7421f2731aa6334ef837d8ce813f705",
+            "error": null
+        },
+        {
+            "package": "com.samsung.sdm",
+            "path": "/system/app/MnoDmClient/MnoDmClient.apk",
+            "status": "success",
+            "sha256": "fe5166248954030718b75eedf2f3227658f92671b9b4782db3ceb6dfded8a9f9",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.app.dressroom",
+            "path": "/system/priv-app/DressRoom/DressRoom.apk",
+            "status": "success",
+            "sha256": "ed4a0216f0b42c01d8c619a9d4867e62b2d2a703a9cea70f467602aa6bdc1b6a",
+            "error": null
+        },
+        {
+            "package": "com.sec.modem.settings",
+            "path": "/system/app/SilentLog/SilentLog.apk",
+            "status": "success",
+            "sha256": "ebb206de048e5a2f0f39b54911edeb9bba4757447822bf2e70c99edf8b86e6cd",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.hdmapp",
+            "path": "/system/priv-app/HdmApk/HdmApk.apk",
+            "status": "success",
+            "sha256": "711f6d7ae1a94e5872ecaa6f465a01c8d68a06577e477d249ece2d08de8b19f3",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.app.factorykeystring",
+            "path": "/system/priv-app/DeviceKeystring/DeviceKeystring.apk",
+            "status": "success",
+            "sha256": "e90ca10a0609e6d29670e5538d6ec9581be5197a9f4f1f4430a549169fae7242",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.scs",
+            "path": "/data/app/~~WDEZpMAJEML0xMbqYYI2FQ==/com.samsung.android.scs-YME6N73n35hHYzzIV0KPzQ==/SamsungCoreServices.apk",
+            "status": "success",
+            "sha256": "89ecbcc34a990fbe2ce2746b15a681446a578cd24ce3907981fd92651a99e4d8",
+            "error": null
+        },
+        {
+            "package": "com.google.android.overlay.modules.documentsui",
+            "path": "/product/overlay/GoogleDocumentsUIOverlay.apk",
+            "status": "success",
+            "sha256": "0a304396c0eb9a4c90b246e05913e5eca28fb918db29775fa7a1d1038410bb1f",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.mtp",
+            "path": "/system/priv-app/MtpApplication/MtpApplication.apk",
+            "status": "success",
+            "sha256": "17955deea62e795dd34c14da8cf0d5824abedcc5e160f8e698615ae836f5f13d",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.themestore",
+            "path": "/system/priv-app/ThemeStore/ThemeStore.apk",
+            "status": "success",
+            "sha256": "987c87c34cf81c67c82dfb4e9c66ba83a8483151c22cff94ba21d0e2462187ba",
+            "error": null
+        },
+        {
+            "package": "com.google.android.gm",
+            "path": "/data/app/~~VbLhKJ3QCF9F3zufStAJ7A==/com.google.android.gm-rOj0e8mhoaY_Ri_N4mW2fw==/base.apk",
+            "status": "success",
+            "sha256": "bd6d1420f81c00bd8b3b2c4c7a0877fb3acd67f954e32880a523b0cd6a3255bb",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.app.clockpack",
+            "path": "/system/priv-app/ClockPack_v80/ClockPack_v80.apk",
+            "status": "success",
+            "sha256": "4cf032b64738bcec2a7ccdbc01361f99223be593a48b9c4ac04df83f83af20e5",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.app.personalization",
+            "path": "/system/app/Personalization/Personalization.apk",
+            "status": "success",
+            "sha256": "82f8a817b64418c6265ecc1446b7183e59dd21ab39abc2c3021852c66419faad",
+            "error": null
+        },
+        {
+            "package": "com.android.providers.telephony.auto_generated_characteristics_rro",
+            "path": "/product/overlay/SecTelephonyProvider__phone__auto_generated_characteristics_rro.apk",
+            "status": "success",
+            "sha256": "ebf56fbc16ca326e47f4a3a7fd05f59a1efc620c19cc41a4cad41f93cbf463fb",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.service.tagservice",
+            "path": "/system/priv-app/HashTagService/HashTagService.apk",
+            "status": "success",
+            "sha256": "3052f55b8e572b6ca599976992f636459ef156545aa5f40c5e0dd3588acef0b6",
+            "error": null
+        },
+        {
+            "package": "com.google.android.overlay.modules.permissioncontroller",
+            "path": "/product/overlay/GooglePermissionControllerOverlay.apk",
+            "status": "success",
+            "sha256": "31d6c41bd3ac26ea6168451133cefa41b0cd0e20abf13a26cd6229a80213653d",
+            "error": null
+        },
+        {
+            "package": "com.google.android.overlay.modules.cellbroadcastreceiver",
+            "path": "/product/overlay/CellBroadcastConfigOverlay.apk",
+            "status": "success",
+            "sha256": "33f1a4b13137e678ba702b3c5e1456f4f462ecae1b5a064d7e22cd3771969ce2",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.app.watchmanagerstub",
+            "path": "/system/app/GearManagerStub/GearManagerStub.apk",
+            "status": "success",
+            "sha256": "1dd8944901b8f10397e05396647b52432e05f68a11cf6ae755eb38ea5c701146",
+            "error": null
+        },
+        {
+            "package": "me.proton.android.lumo",
+            "path": "/data/app/~~fmyMolcXKXsxUESjOgX6tw==/me.proton.android.lumo-hv6k84qMOjEr-CH3TGQZXQ==/base.apk",
+            "status": "success",
+            "sha256": "41b18aef38d3d97cd203380e0a49e2ecdc71f7f17533d7e7301ae667e35475ce",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.app.esimkeystring",
+            "path": "/system/priv-app/EsimKeyString/EsimKeyString.apk",
+            "status": "success",
+            "sha256": "88263c0007f0f402b1d811ad82405cdf89b259a1c8e5a24a8ce1d5f2f07fb5d3",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.shortcutbackupservice",
+            "path": "/system/app/ShortcutBackupService/ShortcutBackupService.apk",
+            "status": "success",
+            "sha256": "05be3a09e6ad72e301062caaf3c3d87e65be3eeff4a66a27d0c21a40f33e283d",
+            "error": null
+        },
+        {
+            "package": "com.android.providers.userdictionary",
+            "path": "/system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk",
+            "status": "success",
+            "sha256": "eb4512f4ca02842857f0864b1e485120ff500c6956c5fde20d3b78278c07a37b",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.sdk.handwriting",
+            "path": "/system/app/HandwritingService/HandwritingService.apk",
+            "status": "success",
+            "sha256": "5fcc1df18ed3777ba65e9769b8bbfe3bfa972cdbac2eb6ccaa47cb41ab68a4cc",
+            "error": null
+        },
+        {
+            "package": "com.google.android.packageinstaller",
+            "path": "/system/priv-app/GooglePackageInstaller/GooglePackageInstaller.apk",
+            "status": "success",
+            "sha256": "c826d4f46f6180897b9246960fbbbe0b8b0a9c05259f51bbfab9e0645aca9a3f",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.knox.sandbox",
+            "path": "/system/priv-app/KnoxSandbox/KnoxSandbox.apk",
+            "status": "success",
+            "sha256": "23846eaada30be77ff997ff1f55ae8fbd81ced1734146f170709c1844ece1343",
+            "error": null
+        },
+        {
+            "package": "com.android.internal.systemui.navbar.threebutton",
+            "path": "/product/overlay/NavigationBarMode3Button/NavigationBarMode3ButtonOverlay.apk",
+            "status": "success",
+            "sha256": "323601cc1737f0c3fdb5f16c3b89825680326a916ef845ea1b1c074084982ee7",
+            "error": null
+        },
+        {
+            "package": "com.indeed.android.jobsearch",
+            "path": "/data/app/~~oFOwqPw98xgJaDmP6-tP-w==/com.indeed.android.jobsearch-Q9zKddXDcJXJTW6qPcPacA==/base.apk",
+            "status": "success",
+            "sha256": "5dbf7ba92de52cc368ac9d2a9bb3f31fbc37c6a77f852075e0efaa5c33119b2d",
+            "error": null
+        },
+        {
+            "package": "io.github.samolego.canta",
+            "path": "/data/app/~~rvSningL8h6o8gTP1_Z-Ag==/io.github.samolego.canta-H4_M_HoNtzvS5FIfB5n1zw==/base.apk",
+            "status": "success",
+            "sha256": "5a646d366905c0be2033aa270b008b3ef79fda99fbc95988445b0f430283a1ed",
+            "error": null
+        },
+        {
+            "package": "com.sec.android.provider.badge",
+            "path": "/system/priv-app/BadgeProvider_N/BadgeProvider_N.apk",
+            "status": "success",
+            "sha256": "267282f197426702e18ffe534dcdf836685741f260d4844dd6243b02f2052351",
+            "error": null
+        },
+        {
+            "package": "com.android.keychain",
+            "path": "/system/app/KeyChain/KeyChain.apk",
+            "status": "success",
+            "sha256": "ac802d110e23eba506116ec69459728fc55e4cb17ef8f1a42e5c9aabe0507d3d",
+            "error": null
+        },
+        {
+            "package": "com.test.LTEfunctionality",
+            "path": "/system/priv-app/LTETest/LTETest.apk",
+            "status": "success",
+            "sha256": "11b1c42278387fb9419d01ea7268b3af86af0f31c1da0aececfc5585f805901a",
+            "error": null
+        },
+        {
+            "package": "com.android.wallpaper.livepicker",
+            "path": "/system/priv-app/LiveWallpapersPicker/LiveWallpapersPicker.apk",
+            "status": "success",
+            "sha256": "5d71a9bcb29ba03d5adbec80b52fc7207ddf99d6160dfd8df8b62c8f418ec8c0",
+            "error": null
+        },
+        {
+            "package": "app.accrescent.client",
+            "path": "/data/app/~~rjcAml2foclwNM90iuDQ0A==/app.accrescent.client-b28JSm0nIImI7Tfcz4oYoA==/base.apk",
+            "status": "success",
+            "sha256": "40f97ac3ee659d8b1f91dba8b84449fe3c14e05c1e82754375252d8746e6b1f5",
+            "error": null
+        },
+        {
+            "package": "com.fsck.k9",
+            "path": "/data/app/~~11BlBXMsriMxP7anHYlLQg==/com.fsck.k9-WaHu32QFqbwENhpjmh_V5g==/base.apk",
+            "status": "success",
+            "sha256": "92cd3a81c7a8d066e517a50932fe85424de7752cb72e76032174d53ec36a2741",
+            "error": null
+        },
+        {
+            "package": "com.samsung.android.knox.zt.framework",
+            "path": "/system/priv-app/KnoxZtFramework/KnoxZtFramework.apk",
+            "status": "success",
+            "sha256": "655c90097928b9274c2a8ce55d6bb43545961de8d4b2c964d8de15b74d926e02",
+            "error": null
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APKAuditResult",
+  "type": "object",
+  "properties": {
+    "timestamp": {
+      "type": "string"
+    },
+    "scan_type": {
+      "type": "string",
+      "enum": ["single", "full_device"]
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "package": { "type": ["string", "null"] },
+          "path": { "type": "string" },
+          "status": { "type": "string", "enum": ["success", "error", "inaccessible"] },
+          "sha256": { "type": ["string", "null"] },
+          "error": { "type": ["string", "null"] }
+        },
+        "required": ["package", "path", "status", "sha256", "error"]
+      }
+    }
+  },
+  "required": ["timestamp", "scan_type", "items"]
+}
