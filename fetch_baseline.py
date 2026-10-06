@@ -107,8 +107,15 @@ def verify_gpg_signature(data, signature, fingerprint):
                 detail = verify_result.stderr.strip()
                 raise RuntimeError(f"GPG signature verification failed: {detail}")
 
-            if "[GNUPG:] GOODSIG " not in verify_result.stdout:
-                raise RuntimeError("GPG did not report a valid detached signature")
+            valid_signers = {
+                line.split()[2].upper()
+                for line in verify_result.stdout.splitlines()
+                if line.startswith("[GNUPG:] VALIDSIG ") and len(line.split()) > 2
+            }
+            if normalized not in valid_signers:
+                raise RuntimeError(
+                    "GPG signature is valid, but the signing-key fingerprint does not match"
+                )
 
     print(f"[+] GPG signature verified against {normalized}")
 
