@@ -3,70 +3,34 @@
 
 import argparse
 import datetime
-import hashlib
 import json
-import subprocess
 import sys
 from pathlib import Path
+
 import jsonschema
 
-def calculate_hashes(file_path):
-    """Calculates SHA-256 hash for a given file."""
-    sha256_hash = hashlib.sha256()
-    try:
-        with open(file_path, "rb") as f:
-            for byte_block in iter(lambda: f.read(65536), b""):
-                sha256_hash.update(byte_block)
-        return {"sha256": sha256_hash.hexdigest()}
-    except Exception as e:
-        raise IOError(f"Failed to read file: {e}")
+from hashchecker import calculate_hashes
+from suro_utils import run_suro
+
 
 def get_installed_apks():
-    """Locates suro.sh dynamically and queries package manager."""
-    suro_path = None
-
-    candidates = [
-        Path("./suro.sh"),
-        Path.home() / "suro.sh",
-        Path.home() / "bin" / "suro.sh",
-        Path.home() / "Gem" / "bin" / "suro.sh",
-        Path.home() / ".local" / "bin" / "suro.sh"
-    ]
-    for candidate in candidates:
-        if candidate.exists():
-            suro_path = candidate.resolve()
-            break
-
-    if not suro_path:
-        for p in Path.home().rglob("suro.sh"):
-            if p.is_file():
-                suro_path = p.resolve()
-                break
-
-    if not suro_path or not suro_path.exists():
-        print("Error: Could not locate suro.sh anywhere in your home directory.", file=sys.stderr)
-        sys.exit(1)
-
+    """Queries package manager through the canonical suro wrapper."""
     try:
-        result = subprocess.run(
-            [str(suro_path), "pm", "list", "packages", "-f"],
-            stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE,
-            text=True,
-            check=True
-        )
-    except subprocess.CalledProcessError as e:
-        print(f"Error executing package manager via wrapper: {e.stderr.strip()}", file=sys.stderr)
+        result = run_suro(["pm", "list", "packages", "-f"], text=True)
+    except Exception as e:
+        print(f"Error executing package manager via suro: {e}", file=sys.stderr)
         sys.exit(1)
 
     apks = []
     for line in result.stdout.splitlines():
+        line = line.strip()
         if line.startswith("package:"):
             content = line[8:]
             if "=" in content:
                 path_str, pkg_name = content.rsplit("=", 1)
                 apks.append((path_str, pkg_name))
     return apks
+
 
 def process_target(path_str, pkg_name=None):
     path = Path(path_str)
@@ -75,7 +39,7 @@ def process_target(path_str, pkg_name=None):
         "path": str(path),
         "status": "success",
         "sha256": None,
-        "error": None
+        "error": None,
     }
 
     if pkg_name:
@@ -99,11 +63,15 @@ def process_target(path_str, pkg_name=None):
     print("-" * 60)
     return record
 
+
 def validate_output(data):
-    """Validates output dictionary against audit_schema.json using jsonschema."""
-    schema_path = Path("audit_schema.json")
+    """Validates output against audit_schema.json next to this script."""
+    schema_path = Path(__file__).resolve().with_name("audit_schema.json")
     if not schema_path.exists():
-        print("[!] Warning: audit_schema.json not found. Skipping schema validation.", file=sys.stderr)
+        print(
+            f"[!] Warning: {schema_path} not found. Skipping schema validation.",
+            file=sys.stderr,
+        )
         return
 
     try:
@@ -118,6 +86,7 @@ def validate_output(data):
         print(f"[!] Failed to parse schema file: {e}", file=sys.stderr)
         sys.exit(1)
 
+
 def main():
     parser = argparse.ArgumentParser(description="APK Integrity Auditor & Exporter")
     parser.add_argument("path", nargs="?", help="Optional specific APK file path to check")
@@ -127,7 +96,7 @@ def main():
     results = {
         "timestamp": datetime.datetime.now().isoformat(),
         "scan_type": "single" if args.path else "full_device",
-        "items": []
+        "items": [],
     }
 
     if args.path:
@@ -141,7 +110,6 @@ def main():
         for path_str, pkg_name in apks:
             results["items"].append(process_target(path_str, pkg_name))
 
-    # Enforce formal schema validation before export
     validate_output(results)
 
     if args.output:
@@ -152,6 +120,8 @@ def main():
             print(f"[+] Results successfully exported to {output_path.resolve()}")
         except Exception as e:
             print(f"[!] Failed to export JSON: {e}", file=sys.stderr)
+            sys.exit(1)
+
 
 if __name__ == "__main__":
     main()
