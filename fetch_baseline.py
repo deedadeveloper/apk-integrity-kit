@@ -95,15 +95,23 @@ def verify_gpg_signature(data, signature, fingerprint):
             )
             if verified.returncode:
                 raise RuntimeError(f"GPG signature verification failed: {verified.stderr.strip()}")
-            valid_signers = {
-                line.split()[2].upper()
-                for line in verified.stdout.splitlines()
-                if line.startswith("[GNUPG:] VALIDSIG ") and len(line.split()) > 2
-            }
-            if normalized not in valid_signers:
+            signer_matches = False
+            for line in verified.stdout.splitlines():
+                if not line.startswith("[GNUPG:] VALIDSIG "):
+                    continue
+                fields = line.split()
+                # VALIDSIG field 2 is the signing key (possibly a subkey); the
+                # optional final field is the primary-key fingerprint.
+                fingerprints_reported = {field.upper() for field in fields[2:3]}
+                if len(fields) >= 12:
+                    fingerprints_reported.add(fields[-1].upper())
+                if normalized in fingerprints_reported:
+                    signer_matches = True
+                    break
+            if not signer_matches:
                 raise RuntimeError(
-                    "Signature is valid, but VALIDSIG did not report the expected full fingerprint "
-                    "as the signing fingerprint. Verify the signing-subkey/primary-key relationship."
+                    "Signature is valid, but neither the signing-key nor reported primary-key "
+                    "fingerprint matches the expected fingerprint."
                 )
     print(f"[+] GPG signature verified against {normalized}")
 
