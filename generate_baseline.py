@@ -3,19 +3,21 @@
 
 import hashlib
 import json
+import subprocess
 import sys
 import time
+from pathlib import Path
 
-from suro_utils import run_suro
+from suro_utils import atomic_write_json, calculate_suro_sha256, run_suro
 
 
 def get_installed_apks():
-    """Queries package manager through the canonical suro wrapper."""
+    """Return package names mapped to their installed APK component paths."""
     try:
         result = run_suro(["pm", "list", "packages", "-f"], text=True)
-    except Exception as e:
-        print(f"[!] Failed to query installed packages via suro: {e}", file=sys.stderr)
-        sys.exit(1)
+    except (OSError, subprocess.SubprocessError) as exc:
+        print(f"[!] Failed to query installed packages via suro: {exc}", file=sys.stderr)
+        raise SystemExit(1) from exc
 
     apks = {}
     for line in result.stdout.splitlines():
@@ -25,58 +27,64 @@ def get_installed_apks():
             if "=" in content:
                 path_str, pkg_name = content.rsplit("=", 1)
                 apks.setdefault(pkg_name, []).append(path_str)
-            elif content.endswith(".apex"):
-                pkg_name = content.split("/")[-1].replace(".apex", "")
-                apks.setdefault(pkg_name, []).append(content)
     return apks
 
 
 def calculate_hashes(path_list):
-    """Hashes one or more APK components, combining split hashes deterministically."""
-    individual_hashes = []
-
-    for p in sorted(path_list):
-        try:
-            result = run_suro(["cat", str(p)], timeout=10)
-        except Exception as e:
-            raise IOError(f"suro failed on {p}: {e}") from e
-        individual_hashes.append(hashlib.sha256(result.stdout).hexdigest())
-
+    """Hash APK components; split packages use a documented deterministic composite digest."""
+    individual_hashes = [calculate_suro_sha256(path) for path in sorted(path_list)]
     if len(individual_hashes) == 1:
         return individual_hashes[0]
-
-    combined = "".join(individual_hashes).encode("utf-8")
-    return hashlib.sha256(combined).hexdigest()
+    # Composite digest: SHA-256 of sorted component SHA-256 hex strings, not APK bytes.
+    return hashlib.sha256("".join(individual_hashes).encode("ascii")).hexdigest()
 
 
 def main():
     print("Querying installed device packages...")
     installed = get_installed_apks()
-
-    manifest = {
-        "metadata": {
-            "generated_at": int(time.time()),
-            "date": time.strftime("%Y-%m-%d %H:%M:%S"),
-            "total_packages": len(installed),
-        },
-        "items": {},
-    }
-
+    items, failures = {}, {}
     total = len(installed)
     print(f"Processing {total} packages...")
 
-    for i, (pkg, paths) in enumerate(installed.items(), 1):
-        print(f"[{i}/{total}] Hashing {pkg}...", end="\r", flush=True)
+    for index, (package, paths) in enumerate(sorted(installed.items()), 1):
+        print(f"[{index}/{total}] Hashing {package}...", flush=True)
         try:
-            manifest["items"][pkg] = calculate_hashes(paths)
-        except Exception as e:
-            print(f"\n[!] Skipping {pkg}: {e}", file=sys.stderr)
+            items[package] = {
+                "sha256": calculate_hashes(paths),
+                "components": len(paths),
+                "hash_method": "sha256" if len(paths) == 1 else "sha256-of-sorted-component-sha256-hex",
+            }
+        except (OSError, ValueError, subprocess.SubprocessError) as exc:
+            failures[package] = str(exc)
+            print(f"[!] Failed {package}: {exc}", file=sys.stderr)
 
-    print("\nSaving manifest...")
-    with open("baseline_manifest.json", "w", encoding="utf-8") as f:
-        json.dump(manifest, f, indent=2)
+    # Never silently turn failed reads into a baseline that looks complete.
+    if failures:
+        print(
+            f"[!] Refusing to write a complete baseline: {len(failures)} of {total} "
+            "packages could not be hashed. Existing output is left untouched.",
+            file=sys.stderr,
+        )
+        print(json.dumps({"failed_packages": failures}, indent=2), file=sys.stderr)
+        raise SystemExit(2)
 
-    print(f"Done! Baseline generated with {len(manifest['items'])} packages.")
+    manifest = {
+        "schema_version": 1,
+        "metadata": {
+            "generated_at": int(time.time()),
+            "date": time.strftime("%Y-%m-%d %H:%M:%S"),
+            "total_packages": total,
+            "complete": True,
+        },
+        "items": items,
+    }
+    output = Path("baseline_manifest.json")
+    try:
+        atomic_write_json(output, manifest)
+    except OSError as exc:
+        print(f"[!] Failed to save baseline: {exc}", file=sys.stderr)
+        raise SystemExit(1) from exc
+    print(f"[+] Complete baseline saved: {len(items)} packages -> {output.resolve()}")
 
 
 if __name__ == "__main__":
