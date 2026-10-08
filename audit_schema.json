@@ -2,26 +2,43 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "APKAuditResult",
   "type": "object",
+  "additionalProperties": false,
   "properties": {
-    "timestamp": {
-      "type": "string"
-    },
-    "scan_type": {
-      "type": "string",
-      "enum": ["single", "full_device"]
-    },
+    "timestamp": { "type": "string", "minLength": 1 },
+    "scan_type": { "type": "string", "enum": ["single", "full_device"] },
     "items": {
       "type": "array",
       "items": {
         "type": "object",
+        "additionalProperties": false,
         "properties": {
           "package": { "type": ["string", "null"] },
-          "path": { "type": "string" },
+          "path": { "type": "string", "minLength": 1 },
           "status": { "type": "string", "enum": ["success", "error", "inaccessible"] },
-          "sha256": { "type": ["string", "null"] },
+          "sha256": { "type": ["string", "null"], "pattern": "^[a-fA-F0-9]{64}$" },
           "error": { "type": ["string", "null"] }
         },
-        "required": ["package", "path", "status", "sha256", "error"]
+        "required": ["package", "path", "status", "sha256", "error"],
+        "allOf": [
+          {
+            "if": { "properties": { "status": { "const": "success" } }, "required": ["status"] },
+            "then": {
+              "properties": {
+                "sha256": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" },
+                "error": { "type": "null" }
+              }
+            }
+          },
+          {
+            "if": { "properties": { "status": { "enum": ["error", "inaccessible"] } }, "required": ["status"] },
+            "then": {
+              "properties": {
+                "sha256": { "type": "null" },
+                "error": { "type": "string", "minLength": 1 }
+              }
+            }
+          }
+        ]
       }
     }
   },
