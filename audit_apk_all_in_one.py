@@ -5,95 +5,95 @@ import argparse
 import datetime
 import json
 import sys
+import subprocess
 from pathlib import Path
 
-from hashchecker import calculate_hashes
-from suro_utils import run_suro
+import jsonschema
+
+from suro_utils import atomic_write_json, calculate_suro_sha256, run_suro
 
 
 def get_installed_apks():
-    """Queries package manager through the canonical suro wrapper."""
+    """Query package manager through suro; ordinary Termux access is not assumed."""
     try:
         result = run_suro(["pm", "list", "packages", "-f"], text=True)
-    except Exception as e:
-        print(f"Error executing package manager via suro: {e}", file=sys.stderr)
-        sys.exit(1)
-
+    except (OSError, subprocess.SubprocessError) as exc:
+        print(f"[!] Cannot query installed APK paths: {exc}", file=sys.stderr)
+        raise SystemExit(1) from exc
     apks = []
     for line in result.stdout.splitlines():
         line = line.strip()
         if line.startswith("package:"):
             content = line[8:]
             if "=" in content:
-                path_str, pkg_name = content.rsplit("=", 1)
-                apks.append((path_str, pkg_name))
+                path_str, package = content.rsplit("=", 1)
+                apks.append((path_str, package))
     return apks
 
 
-def process_target(path_str, pkg_name=None):
-    path = Path(path_str)
+def process_target(path_str, package=None):
     record = {
-        "package": pkg_name,
-        "path": str(path),
+        "package": package,
+        "path": str(path_str),
         "status": "success",
         "sha256": None,
         "error": None,
     }
-
-    if pkg_name:
-        print(f"Package: {pkg_name}")
-    print(f"Path:    {path}")
-
-    if path.is_file():
-        try:
-            hashes = calculate_hashes(path)
-            record["sha256"] = hashes["sha256"]
-            print(f"SHA-256: {hashes['sha256']}")
-        except Exception as e:
-            record["status"] = "error"
-            record["error"] = str(e)
-            print(f"Error reading file: {e}")
-    else:
+    if package:
+        print(f"Package: {package}")
+    print(f"Path:    {path_str}")
+    try:
+        # Do not use Path.is_file(): it checks Termux's permissions, not suro's.
+        digest = calculate_suro_sha256(path_str)
+        record["sha256"] = digest
+        print(f"SHA-256: {digest}")
+    except (OSError, ValueError, subprocess.SubprocessError) as exc:
         record["status"] = "inaccessible"
-        record["error"] = "File not accessible or restricted"
-        print("[!] Status: File not accessible or restricted.")
-
+        record["error"] = str(exc)
+        print(f"[!] Privileged hash failed: {exc}")
     print("-" * 60)
     return record
 
 
+def validate_output(data):
+    """Fail closed if the schema is missing, malformed, or the result is invalid."""
+    schema_path = Path(__file__).resolve().with_name("audit_schema.json")
+    try:
+        with schema_path.open("r", encoding="utf-8") as stream:
+            schema = json.load(stream)
+        jsonschema.validate(instance=data, schema=schema)
+    except (OSError, json.JSONDecodeError, jsonschema.SchemaError, jsonschema.ValidationError) as exc:
+        print(f"[!] Audit output validation failed: {exc}", file=sys.stderr)
+        raise SystemExit(1) from exc
+    print("[+] Schema validation passed.")
+
+
 def main():
     parser = argparse.ArgumentParser(description="APK Integrity Auditor & Exporter")
-    parser.add_argument("path", nargs="?", help="Optional specific APK file path to check")
-    parser.add_argument("-o", "--output", help="Export results to a JSON file", default=None)
+    parser.add_argument("path", nargs="?", help="Optional specific file path to check")
+    parser.add_argument("-o", "--output", help="Export results to a JSON file")
     args = parser.parse_args()
-
     results = {
         "timestamp": datetime.datetime.now().isoformat(),
         "scan_type": "single" if args.path else "full_device",
         "items": [],
     }
-
     if args.path:
-        print(f"Auditing single target: {args.path}\n")
         results["items"].append(process_target(args.path))
     else:
-        print("Fetching installed APK paths from device...")
+        print("Fetching installed APK paths through suro...")
         apks = get_installed_apks()
-        print(f"Found {len(apks)} packages. Beginning hash verification...\n")
+        print(f"Found {len(apks)} package paths.")
+        results["items"] = [process_target(path, package) for path, package in apks]
 
-        for path_str, pkg_name in apks:
-            results["items"].append(process_target(path_str, pkg_name))
-
+    validate_output(results)
     if args.output:
-        output_path = Path(args.output)
         try:
-            with open(output_path, "w", encoding="utf-8") as f:
-                json.dump(results, f, indent=4)
-            print(f"[+] Results successfully exported to {output_path.resolve()}")
-        except Exception as e:
-            print(f"[!] Failed to export JSON: {e}", file=sys.stderr)
-            sys.exit(1)
+            atomic_write_json(args.output, results, indent=2)
+            print(f"[+] Results atomically exported to {Path(args.output).resolve()}")
+        except OSError as exc:
+            print(f"[!] Failed to export JSON: {exc}", file=sys.stderr)
+            raise SystemExit(1) from exc
 
 
 if __name__ == "__main__":
