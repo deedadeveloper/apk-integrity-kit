@@ -25,32 +25,32 @@ Verify the expected executable with:
 command -v suro
 ```
 
-The current toolkit expects `suro` at `/data/data/com.termux/files/usr/bin/suro`.
+`suro` is optional on desktop Linux. On Termux/Android it is the execution backend, expected by default at `/data/data/com.termux/files/usr/bin/suro`; override its location with the `SURO_PATH` environment variable.
 
 ## Usage
 
 ### Audit one APK
 
 ```sh
-python audit_apk_all_in_one.py /path/to/app.apk
+python3 audit_apk_all_in_one.py /path/to/app.apk
 ```
 
 ### Audit installed APKs
 
 ```sh
-python audit_apk_all_in_one.py
+python3 audit_apk_all_in_one.py
 ```
 
 ### Generate a baseline
 
 ```sh
-python generate_baseline.py
+python3 generate_baseline.py
 ```
 
 ### Verify against a baseline
 
 ```sh
-python verify_baseline.py
+python3 verify_baseline.py
 ```
 
 See the individual scripts for their current arguments and behavior.
