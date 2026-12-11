@@ -2,20 +2,25 @@
 
 Android/Termux tooling for APK integrity auditing, hashing, baseline generation, and verification.
 
+## Why
+
+Installed APKs can be replaced or modified without any visible change. This toolkit answers one question with evidence instead of guessing: does what's on the device right now match a known-good baseline? Hash what's installed, compare it against a baseline, and get a structured answer.
+
 ## What it does
 
-- Audit a single APK or scan installed APKs across the device.
+- Audit a single APK or scan every installed APK on the device.
 - Calculate SHA-256 hashes consistently across the toolkit.
-- Generate and verify local integrity baselines.
-- Consume authenticated upstream baselines where supported.
-- Export structured JSON audit results.
+- Generate a local integrity baseline of the device's installed apps.
+- Verify the device against a baseline and report what changed.
+- Ingest authenticated upstream baselines (F-Droid indexes, GPG-verified; GitHub releases).
+- Export structured JSON audit results validated against `audit_schema.json`.
 
 ## Requirements
 
 - Android with Termux
 - Python 3
 - A working `suro` execution backend for operations that require elevated Android shell access
-- `gpg` for authenticated F-Droid baseline retrieval
+- `gpg` — only needed for authenticated F-Droid baseline retrieval
 
 The toolkit invokes `suro` as an execution backend. The backend is environment-specific and is not included in this repository. Depending on the environment, the backend may use Shizuku/Rish or another mechanism.
 
@@ -27,19 +32,29 @@ command -v suro
 
 The current toolkit expects `suro` at `/data/data/com.termux/files/usr/bin/suro`.
 
+## Quickstart
+
+```sh
+git clone https://github.com/deedadeveloper/apk-integrity-kit.git
+cd apk-integrity-kit
+python audit_apk_all_in_one.py
+```
+
 ## Usage
 
 ### Audit one APK
 
 ```sh
-python audit_apk_all_in_one.py /path/to/app.apk
+python audit_apk_all_in_one.py /path/to/app.apk -o audit_results.json
 ```
 
-### Audit installed APKs
+### Audit all installed APKs
 
 ```sh
-python audit_apk_all_in_one.py
+python audit_apk_all_in_one.py -o audit_results.json
 ```
+
+Without a path, the toolkit lists installed packages with `pm list packages -f` (through `suro`) and hashes each one. Each result carries a `status` of `success`, `error`, or `inaccessible` — protected paths report `inaccessible` instead of failing the run.
 
 ### Generate a baseline
 
@@ -47,13 +62,47 @@ python audit_apk_all_in_one.py
 python generate_baseline.py
 ```
 
+Scans installed packages and writes `baseline_manifest.json`. Split APKs are hashed per component and combined deterministically, so the same app always produces the same baseline hash; `.apex` packages are included.
+
 ### Verify against a baseline
 
 ```sh
-python verify_baseline.py
+python verify_baseline.py -b baseline_manifest.json
 ```
 
-See the individual scripts for their current arguments and behavior.
+Re-hashes what's installed now and reports what matches, what changed, and what's missing or new.
+
+### Fetch an upstream baseline
+
+```sh
+python fetch_baseline.py -f https://f-droid.org/repo/index-v1.json -o upstream_baseline.json
+```
+
+Official f-droid.org indexes are GPG-verified automatically against the F-Droid signing key. For a non-default index, pass `--fdroid-signature` and `--fdroid-fingerprint`. GitHub releases work as a source too:
+
+```sh
+python fetch_baseline.py -g owner/repo -o upstream_baseline.json
+```
+
+### Example result
+
+```json
+{
+  "timestamp": "2026-11-30T10:30:00",
+  "scan_type": "full_device",
+  "items": [
+    {
+      "package": "com.example.app",
+      "path": "/data/app/com.example.app/base.apk",
+      "status": "success",
+      "sha256": "9f86d081884c7d659a2feaa0c55ad015...",
+      "error": null
+    }
+  ]
+}
+```
+
+Results follow `audit_schema.json` (`APKAuditResult`).
 
 ## Project structure
 
